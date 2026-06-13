@@ -1,0 +1,113 @@
+# Project Status
+2026-06-13T17:26:02Z
+
+## Completed Features
+- Clean architecture foundation
+- Domain entities (Property, Room, Availability, Lead, Conversation, Notification, SyncJob, SyncResult, BookingCalendarEvent)
+- Application utilities (Result type, logger, date helpers)
+- Repository interfaces (LeadRepository, AvailabilityRepository, ConversationRepository, NotificationProvider, RoomRepository, SyncResultRepository)
+- Supabase repository implementations (with typed Database)
+- Supabase migration SQL
+- RLS policies (simple owner-based)
+- Seed data
+- Supabase TypeScript types
+- Architecture documentation
+- Room Management vertical slice
+- Manual availability management
+- Lead management vertical slice
+- Telegram notification system
+- Telegram guest interaction and webhook layer
+- Host dashboard UI
+- Calendar synchronization contract layer
+- Booking.com iCal synchronization
+- Scheduled synchronization orchestration
+- Synchronization monitoring UI
+
+## Files Created
+- src/domain/property.ts
+- src/domain/room.ts
+- src/domain/availability.ts
+- src/domain/lead.ts
+- src/domain/conversation.ts
+- src/domain/notification.ts
+- src/domain/telegram-message.ts
+- src/domain/sync-job.ts
+- src/domain/sync-result.ts
+- src/domain/booking-calendar-event.ts
+- src/application/result.ts
+- src/application/logger.ts
+- src/application/date-helpers.ts
+- src/application/room-service.ts
+- src/application/availability-service.ts
+- src/application/lead-service.ts
+- src/application/notification-service.ts
+- src/application/telegram-assistant.ts
+- src/application/telegram-message-handler.ts
+- src/application/booking-sync-service.ts
+- src/interfaces/lead-repository.ts
+- src/interfaces/availability-repository.ts
+- src/interfaces/conversation-repository.ts
+- src/interfaces/notification-provider.ts
+- src/interfaces/room-repository.ts
+- src/interfaces/calendar-provider.ts
+- src/interfaces/sync-service.ts
+- src/interfaces/sync-result-repository.ts
+- src/infrastructure/supabase-lead-repository.ts
+- src/infrastructure/supabase-availability-repository.ts
+- src/infrastructure/supabase-conversation-repository.ts
+- src/infrastructure/supabase-room-repository.ts
+- src/infrastructure/telegram-notification-provider.ts
+- src/infrastructure/telegram-http-notification-provider.ts
+- src/infrastructure/booking-calendar-adapter.ts
+- src/infrastructure/supabase-sync-result-repository.ts
+- src/infrastructure/__mocks__/room-repository-mock.ts
+- src/database.types.ts
+- src/__tests__/room-service.test.ts
+- supabase/migrations/001_create_tables.sql
+- supabase/migrations/002_rls_policies.sql
+- supabase/migrations/003_seed_data.sql
+- supabase/migrations/004_create_sync_results.sql
+- supabase/migrations/005_create_sync_jobs.sql
+- supabase/functions/sync/index.ts
+- supabase/scheduler.sql
+- app/api/rooms/route.ts
+- app/api/rooms/[id]/route.ts
+- app/api/availability/route.ts
+- app/api/leads/route.ts
+- app/api/leads/[id]/route.ts
+- app/api/telegram/webhook/route.ts
+- app/api/sync/booking/route.ts
+- app/api/sync/status/route.ts
+- app/api/sync/jobs/[id]/retry/route.ts
+- app/layout.tsx
+- app/page.tsx
+- app/rooms/page.tsx
+- app/availability/page.tsx
+- app/leads/page.tsx
+- app/notifications/page.tsx
+- app/sync/page.tsx
+- app/components/dashboard-components.tsx
+- app/components/notification-history.ts
+- README.md
+- ARCHITECTURE.md
+
+## Files Modified
+- app/layout.tsx
+- app/rooms/page.tsx
+- app/availability/page.tsx
+- app/leads/page.tsx
+- app/components/dashboard-components.tsx
+- src/domain/sync-job.ts
+- src/interfaces/availability-repository.ts
+- src/interfaces/notification-provider.ts
+- src/application/notification-service.ts
+- src/infrastructure/telegram-notification-provider.ts
+- PROJECT_STATUS.md
+
+## Outstanding Tasks
+- Install dependencies (npm install) and restore the local Next binary
+- Run full Next build after dependencies are restored
+- API routes for inquiries and conversations
+- Server-side notification history persistence
+- Replace scheduler.sql placeholders with the Supabase project URL and service role key
+- Airbnb sync provider
